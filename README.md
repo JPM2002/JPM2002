@@ -121,10 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-02 02:01 UTC_
+_Last updated: 2026-12-03 06:57 UTC_
 
 
-_No new results in the chosen window._
+| # | Title | Cat. | Date | Links |
+|:-:|:------|:----:|:----:|:------|
+| 1 | **[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/pdf/2612.04361v1)**<br><sub>Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu</sub> | cs.RO | 2026-12-02 | [pdf](https://arxiv.org/pdf/2612.04361v1) · [abs](https://arxiv.org/abs/2612.04361v1) |
+| 2 | **[Grounded Policy Learning for Computer Use Agents](https://arxiv.org/pdf/2612.04357v1)**<br><sub>Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin</sub> | cs.AI | 2026-12-02 | [pdf](https://arxiv.org/pdf/2612.04357v1) · [abs](https://arxiv.org/abs/2612.04357v1) |
+| 3 | **[Rover: Interaction-Preserving Video Reshooting](https://arxiv.org/pdf/2612.04354v1)**<br><sub>Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen, Zan Gojcic, Fayao Liu, Guosheng Lin, Jiawei Ren</sub> | cs.CV | 2026-12-02 | [pdf](https://arxiv.org/pdf/2612.04354v1) · [abs](https://arxiv.org/abs/2612.04354v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
