@@ -121,14 +121,10 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-05 15:29 UTC_
+_Last updated: 2026-12-06 15:31 UTC_
 
 
-| # | Title | Cat. | Date | Links |
-|:-:|:------|:----:|:----:|:------|
-| 1 | **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/pdf/2612.06318v1)**<br><sub>Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu</sub> | cs.CV | 2026-12-03 | [pdf](https://arxiv.org/pdf/2612.06318v1) · [abs](https://arxiv.org/abs/2612.06318v1) |
-| 2 | **[ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/pdf/2612.06314v1)**<br><sub>Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar, Mauricio Delbracio</sub> | cs.CV | 2026-12-03 | [pdf](https://arxiv.org/pdf/2612.06314v1) · [abs](https://arxiv.org/abs/2612.06314v1) |
-| 3 | **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/pdf/2612.06312v1)**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | cs.CV | 2026-12-03 | [pdf](https://arxiv.org/pdf/2612.06312v1) · [abs](https://arxiv.org/abs/2612.06312v1) |
+_No new results in the chosen window._
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
