@@ -121,10 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-07 19:02 UTC_
+_Last updated: 2026-12-08 18:04 UTC_
 
 
-_No new results in the chosen window._
+| # | Title | Cat. | Date | Links |
+|:-:|:------|:----:|:----:|:------|
+| 1 | **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](https://arxiv.org/pdf/2612.11716v1)**<br><sub>Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11716v1) · [abs](https://arxiv.org/abs/2612.11716v1) |
+| 2 | **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/pdf/2612.11712v1)**<br><sub>Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11712v1) · [abs](https://arxiv.org/abs/2612.11712v1) |
+| 3 | **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](https://arxiv.org/pdf/2612.11710v1)**<br><sub>Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh, Chuan Li, Katerina Fragkiadaki, Deepak Pathak</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11710v1) · [abs](https://arxiv.org/abs/2612.11710v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
