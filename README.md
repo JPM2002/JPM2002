@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-08 18:04 UTC_
+_Last updated: 2026-12-09 20:36 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](https://arxiv.org/pdf/2612.11716v1)**<br><sub>Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11716v1) · [abs](https://arxiv.org/abs/2612.11716v1) |
-| 2 | **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/pdf/2612.11712v1)**<br><sub>Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11712v1) · [abs](https://arxiv.org/abs/2612.11712v1) |
-| 3 | **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](https://arxiv.org/pdf/2612.11710v1)**<br><sub>Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh, Chuan Li, Katerina Fragkiadaki, Deepak Pathak</sub> | cs.CV | 2026-12-07 | [pdf](https://arxiv.org/pdf/2612.11710v1) · [abs](https://arxiv.org/abs/2612.11710v1) |
+| 1 | **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/pdf/2612.13700v1)**<br><sub>Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13700v1) · [abs](https://arxiv.org/abs/2612.13700v1) |
+| 2 | **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/pdf/2612.13699v1)**<br><sub>Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua Wu, Xiawu Zheng, Yibo Hu, Meiguang Jin, Chaoyou Fu</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13699v1) · [abs](https://arxiv.org/abs/2612.13699v1) |
+| 3 | **[GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](https://arxiv.org/pdf/2612.13697v1)**<br><sub>Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi, Kanzhi Wu</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13697v1) · [abs](https://arxiv.org/abs/2612.13697v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
