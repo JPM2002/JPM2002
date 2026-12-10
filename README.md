@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-09 20:36 UTC_
+_Last updated: 2026-12-10 22:24 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/pdf/2612.13700v1)**<br><sub>Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13700v1) · [abs](https://arxiv.org/abs/2612.13700v1) |
-| 2 | **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/pdf/2612.13699v1)**<br><sub>Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua Wu, Xiawu Zheng, Yibo Hu, Meiguang Jin, Chaoyou Fu</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13699v1) · [abs](https://arxiv.org/abs/2612.13699v1) |
-| 3 | **[GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](https://arxiv.org/pdf/2612.13697v1)**<br><sub>Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi, Kanzhi Wu</sub> | cs.CV | 2026-12-08 | [pdf](https://arxiv.org/pdf/2612.13697v1) · [abs](https://arxiv.org/abs/2612.13697v1) |
+| 1 | **[StreamJIT: Duplex inference for Timely Proactive Video Interaction](https://arxiv.org/pdf/2612.15490v1)**<br><sub>Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu, Hohin Kwan, Zheng Ji, Songlin Yang, Anyi Rao</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15490v1) · [abs](https://arxiv.org/abs/2612.15490v1) |
+| 2 | **[Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/pdf/2612.15489v1)**<br><sub>Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15489v1) · [abs](https://arxiv.org/abs/2612.15489v1) |
+| 3 | **[DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion](https://arxiv.org/pdf/2612.15485v1)**<br><sub>Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Park Min Kyu, Hyungju Chun, Jeany Son, Seungryong Kim</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15485v1) · [abs](https://arxiv.org/abs/2612.15485v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
