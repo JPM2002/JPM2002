@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-10 22:24 UTC_
+_Last updated: 2026-12-11 23:14 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[StreamJIT: Duplex inference for Timely Proactive Video Interaction](https://arxiv.org/pdf/2612.15490v1)**<br><sub>Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu, Hohin Kwan, Zheng Ji, Songlin Yang, Anyi Rao</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15490v1) · [abs](https://arxiv.org/abs/2612.15490v1) |
-| 2 | **[Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/pdf/2612.15489v1)**<br><sub>Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15489v1) · [abs](https://arxiv.org/abs/2612.15489v1) |
-| 3 | **[DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion](https://arxiv.org/pdf/2612.15485v1)**<br><sub>Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Park Min Kyu, Hyungju Chun, Jeany Son, Seungryong Kim</sub> | cs.CV | 2026-12-09 | [pdf](https://arxiv.org/pdf/2612.15485v1) · [abs](https://arxiv.org/abs/2612.15485v1) |
+| 1 | **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/pdf/2612.17347v1)**<br><sub>Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17347v1) · [abs](https://arxiv.org/abs/2612.17347v1) |
+| 2 | **[Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/pdf/2612.17346v1)**<br><sub>Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17346v1) · [abs](https://arxiv.org/abs/2612.17346v1) |
+| 3 | **[VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing](https://arxiv.org/pdf/2612.17345v1)**<br><sub>Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu, Wei-Lun Chao, Yu-Lun Liu</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17345v1) · [abs](https://arxiv.org/abs/2612.17345v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
