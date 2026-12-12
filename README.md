@@ -121,14 +121,10 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-11 23:14 UTC_
+_Last updated: 2026-12-12 21:57 UTC_
 
 
-| # | Title | Cat. | Date | Links |
-|:-:|:------|:----:|:----:|:------|
-| 1 | **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/pdf/2612.17347v1)**<br><sub>Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17347v1) · [abs](https://arxiv.org/abs/2612.17347v1) |
-| 2 | **[Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/pdf/2612.17346v1)**<br><sub>Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17346v1) · [abs](https://arxiv.org/abs/2612.17346v1) |
-| 3 | **[VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing](https://arxiv.org/pdf/2612.17345v1)**<br><sub>Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu, Wei-Lun Chao, Yu-Lun Liu</sub> | cs.CV | 2026-12-10 | [pdf](https://arxiv.org/pdf/2612.17345v1) · [abs](https://arxiv.org/abs/2612.17345v1) |
+_No new results in the chosen window._
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
