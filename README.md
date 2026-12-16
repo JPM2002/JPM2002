@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-16 02:10 UTC_
+_Last updated: 2026-12-16 17:00 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis](https://arxiv.org/pdf/2612.23650v1)**<br><sub>Bingqing Zhang, Yang Li, Brano Kusy, Russ Babcock, Andy Steven, Joey Crosswell, Sutinee Sinutok, Ponlachart Chotikarn, Mathinee Yucharoen, Xue Li, Sen Wang, Jiajun Liu</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23650v1) · [abs](https://arxiv.org/abs/2612.23650v1) |
-| 2 | **[DraftForge: Dimensioned Engineering Drawings to CadQuery](https://arxiv.org/pdf/2612.23643v1)**<br><sub>Siddhartha Datta</sub> | cs.AI | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23643v1) · [abs](https://arxiv.org/abs/2612.23643v1) |
-| 3 | **[WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/pdf/2612.23630v1)**<br><sub>Zhuoqun Zhang, Zhengqin Xu, Junxin Lu, Dan Zeng</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23630v1) · [abs](https://arxiv.org/abs/2612.23630v1) |
+| 1 | **[ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/pdf/2612.25148v1)**<br><sub>Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25148v1) · [abs](https://arxiv.org/abs/2612.25148v1) |
+| 2 | **[MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/pdf/2612.25145v1)**<br><sub>Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber, Tarasha Khurana, Deva Ramanan</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25145v1) · [abs](https://arxiv.org/abs/2612.25145v1) |
+| 3 | **[SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](https://arxiv.org/pdf/2612.25141v1)**<br><sub>Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25141v1) · [abs](https://arxiv.org/abs/2612.25141v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
