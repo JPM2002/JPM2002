@@ -121,10 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-15 01:21 UTC_
+_Last updated: 2026-12-16 02:10 UTC_
 
 
-_No new results in the chosen window._
+| # | Title | Cat. | Date | Links |
+|:-:|:------|:----:|:----:|:------|
+| 1 | **[CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis](https://arxiv.org/pdf/2612.23650v1)**<br><sub>Bingqing Zhang, Yang Li, Brano Kusy, Russ Babcock, Andy Steven, Joey Crosswell, Sutinee Sinutok, Ponlachart Chotikarn, Mathinee Yucharoen, Xue Li, Sen Wang, Jiajun Liu</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23650v1) · [abs](https://arxiv.org/abs/2612.23650v1) |
+| 2 | **[DraftForge: Dimensioned Engineering Drawings to CadQuery](https://arxiv.org/pdf/2612.23643v1)**<br><sub>Siddhartha Datta</sub> | cs.AI | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23643v1) · [abs](https://arxiv.org/abs/2612.23643v1) |
+| 3 | **[WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/pdf/2612.23630v1)**<br><sub>Zhuoqun Zhang, Zhengqin Xu, Junxin Lu, Dan Zeng</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.23630v1) · [abs](https://arxiv.org/abs/2612.23630v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
