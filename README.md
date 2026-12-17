@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-16 17:00 UTC_
+_Last updated: 2026-12-17 12:50 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/pdf/2612.25148v1)**<br><sub>Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25148v1) · [abs](https://arxiv.org/abs/2612.25148v1) |
-| 2 | **[MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/pdf/2612.25145v1)**<br><sub>Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber, Tarasha Khurana, Deva Ramanan</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25145v1) · [abs](https://arxiv.org/abs/2612.25145v1) |
-| 3 | **[SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](https://arxiv.org/pdf/2612.25141v1)**<br><sub>Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel</sub> | cs.CV | 2026-12-15 | [pdf](https://arxiv.org/pdf/2612.25141v1) · [abs](https://arxiv.org/abs/2612.25141v1) |
+| 1 | **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/pdf/2612.27231v1)**<br><sub>Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo</sub> | cs.CV | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27231v1) · [abs](https://arxiv.org/abs/2612.27231v1) |
+| 2 | **[Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/pdf/2612.27229v1)**<br><sub>Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu, Chuang Gan</sub> | cs.RO | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27229v1) · [abs](https://arxiv.org/abs/2612.27229v1) |
+| 3 | **[OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/pdf/2612.27228v1)**<br><sub>Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani</sub> | cs.CV | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27228v1) · [abs](https://arxiv.org/abs/2612.27228v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
