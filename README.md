@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-17 12:50 UTC_
+_Last updated: 2026-12-18 12:29 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/pdf/2612.27231v1)**<br><sub>Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo</sub> | cs.CV | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27231v1) · [abs](https://arxiv.org/abs/2612.27231v1) |
-| 2 | **[Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/pdf/2612.27229v1)**<br><sub>Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu, Chuang Gan</sub> | cs.RO | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27229v1) · [abs](https://arxiv.org/abs/2612.27229v1) |
-| 3 | **[OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/pdf/2612.27228v1)**<br><sub>Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani</sub> | cs.CV | 2026-12-16 | [pdf](https://arxiv.org/pdf/2612.27228v1) · [abs](https://arxiv.org/abs/2612.27228v1) |
+| 1 | **[AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/pdf/2612.29449v1)**<br><sub>Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen</sub> | cs.CV | 2026-12-17 | [pdf](https://arxiv.org/pdf/2612.29449v1) · [abs](https://arxiv.org/abs/2612.29449v1) |
+| 2 | **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/pdf/2612.29448v1)**<br><sub>Connor Dunlop, Pinar Yanardag</sub> | cs.CV | 2026-12-17 | [pdf](https://arxiv.org/pdf/2612.29448v1) · [abs](https://arxiv.org/abs/2612.29448v1) |
+| 3 | **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/pdf/2612.29447v1)**<br><sub>Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan</sub> | cs.CV | 2026-12-17 | [pdf](https://arxiv.org/pdf/2612.29447v1) · [abs](https://arxiv.org/abs/2612.29447v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
