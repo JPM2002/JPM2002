@@ -121,10 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-21 14:54 UTC_
+_Last updated: 2026-12-22 13:50 UTC_
 
 
-_No new results in the chosen window._
+| # | Title | Cat. | Date | Links |
+|:-:|:------|:----:|:----:|:------|
+| 1 | **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](https://arxiv.org/pdf/2612.35528v1)**<br><sub>Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati, Jesse Allardice</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35528v1) · [abs](https://arxiv.org/abs/2612.35528v1) |
+| 2 | **[TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](https://arxiv.org/pdf/2612.35525v1)**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35525v1) · [abs](https://arxiv.org/abs/2612.35525v1) |
+| 3 | **[States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://arxiv.org/pdf/2612.35523v1)**<br><sub>Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35523v1) · [abs](https://arxiv.org/abs/2612.35523v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
