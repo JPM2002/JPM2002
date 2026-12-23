@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-22 13:50 UTC_
+_Last updated: 2026-12-23 13:34 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](https://arxiv.org/pdf/2612.35528v1)**<br><sub>Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati, Jesse Allardice</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35528v1) · [abs](https://arxiv.org/abs/2612.35528v1) |
-| 2 | **[TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](https://arxiv.org/pdf/2612.35525v1)**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35525v1) · [abs](https://arxiv.org/abs/2612.35525v1) |
-| 3 | **[States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://arxiv.org/pdf/2612.35523v1)**<br><sub>Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu</sub> | cs.CV | 2026-12-21 | [pdf](https://arxiv.org/pdf/2612.35523v1) · [abs](https://arxiv.org/abs/2612.35523v1) |
+| 1 | **[ConvNets Beat Transformers in Parameter-Matched Looped Vision Models](https://arxiv.org/pdf/2612.37755v1)**<br><sub>Chaohao Yang, Jin Hong Moon, Anand Bhattad</sub> | cs.CV | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37755v1) · [abs](https://arxiv.org/abs/2612.37755v1) |
+| 2 | **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/pdf/2612.37744v1)**<br><sub>Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen</sub> | cs.LG | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37744v1) · [abs](https://arxiv.org/abs/2612.37744v1) |
+| 3 | **[VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/pdf/2612.37737v1)**<br><sub>Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang</sub> | cs.CV | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37737v1) · [abs](https://arxiv.org/abs/2612.37737v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
