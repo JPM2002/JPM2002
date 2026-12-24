@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-23 13:34 UTC_
+_Last updated: 2026-12-24 13:40 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[ConvNets Beat Transformers in Parameter-Matched Looped Vision Models](https://arxiv.org/pdf/2612.37755v1)**<br><sub>Chaohao Yang, Jin Hong Moon, Anand Bhattad</sub> | cs.CV | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37755v1) · [abs](https://arxiv.org/abs/2612.37755v1) |
-| 2 | **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/pdf/2612.37744v1)**<br><sub>Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen</sub> | cs.LG | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37744v1) · [abs](https://arxiv.org/abs/2612.37744v1) |
-| 3 | **[VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/pdf/2612.37737v1)**<br><sub>Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang</sub> | cs.CV | 2026-12-22 | [pdf](https://arxiv.org/pdf/2612.37737v1) · [abs](https://arxiv.org/abs/2612.37737v1) |
+| 1 | **[The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/pdf/2612.39739v1)**<br><sub>Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu</sub> | cs.AI | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39739v1) · [abs](https://arxiv.org/abs/2612.39739v1) |
+| 2 | **[Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention](https://arxiv.org/pdf/2612.39658v1)**<br><sub>Sanjeev Manivannan, Vinay Chennamolla, Sharanya Gupta Shathavelli, Ashish Reddy Tummuri</sub> | cs.CV | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39658v1) · [abs](https://arxiv.org/abs/2612.39658v1) |
+| 3 | **[SPAR: Learning VLM Risk from Structured Peer Agreement](https://arxiv.org/pdf/2612.39637v1)**<br><sub>Yuyang Liu, Meng Cao, Jian Zhang, Haoze Zhao</sub> | cs.CV | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39637v1) · [abs](https://arxiv.org/abs/2612.39637v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
