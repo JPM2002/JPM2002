@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-24 13:40 UTC_
+_Last updated: 2026-12-25 13:31 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/pdf/2612.39739v1)**<br><sub>Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu</sub> | cs.AI | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39739v1) · [abs](https://arxiv.org/abs/2612.39739v1) |
-| 2 | **[Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention](https://arxiv.org/pdf/2612.39658v1)**<br><sub>Sanjeev Manivannan, Vinay Chennamolla, Sharanya Gupta Shathavelli, Ashish Reddy Tummuri</sub> | cs.CV | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39658v1) · [abs](https://arxiv.org/abs/2612.39658v1) |
-| 3 | **[SPAR: Learning VLM Risk from Structured Peer Agreement](https://arxiv.org/pdf/2612.39637v1)**<br><sub>Yuyang Liu, Meng Cao, Jian Zhang, Haoze Zhao</sub> | cs.CV | 2026-12-23 | [pdf](https://arxiv.org/pdf/2612.39637v1) · [abs](https://arxiv.org/abs/2612.39637v1) |
+| 1 | **[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/pdf/2612.41457v1)**<br><sub>Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei</sub> | cs.CV | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41457v1) · [abs](https://arxiv.org/abs/2612.41457v1) |
+| 2 | **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/pdf/2612.41456v1)**<br><sub>Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai</sub> | cs.CV | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41456v1) · [abs](https://arxiv.org/abs/2612.41456v1) |
+| 3 | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/pdf/2612.41454v1)**<br><sub>Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu</sub> | cs.RO | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41454v1) · [abs](https://arxiv.org/abs/2612.41454v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
