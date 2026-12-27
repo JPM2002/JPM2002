@@ -121,14 +121,10 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-26 12:50 UTC_
+_Last updated: 2026-12-27 13:00 UTC_
 
 
-| # | Title | Cat. | Date | Links |
-|:-:|:------|:----:|:----:|:------|
-| 1 | **[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/pdf/2612.41457v1)**<br><sub>Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei</sub> | cs.CV | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41457v1) · [abs](https://arxiv.org/abs/2612.41457v1) |
-| 2 | **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/pdf/2612.41456v1)**<br><sub>Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai</sub> | cs.CV | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41456v1) · [abs](https://arxiv.org/abs/2612.41456v1) |
-| 3 | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/pdf/2612.41454v1)**<br><sub>Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu</sub> | cs.RO | 2026-12-24 | [pdf](https://arxiv.org/pdf/2612.41454v1) · [abs](https://arxiv.org/abs/2612.41454v1) |
+_No new results in the chosen window._
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
