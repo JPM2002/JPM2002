@@ -121,10 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-28 16:18 UTC_
+_Last updated: 2026-12-29 14:53 UTC_
 
 
-_No new results in the chosen window._
+| # | Title | Cat. | Date | Links |
+|:-:|:------|:----:|:----:|:------|
+| 1 | **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/pdf/2612.45387v1)**<br><sub>Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung, Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang</sub> | cs.RO | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45387v1) · [abs](https://arxiv.org/abs/2612.45387v1) |
+| 2 | **[Beyond Invariance: Learning Typed Multiview Representations](https://arxiv.org/pdf/2612.45388v1)**<br><sub>Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber, Ronald Clark</sub> | cs.CV | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45388v1) · [abs](https://arxiv.org/abs/2612.45388v1) |
+| 3 | **[CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/pdf/2612.45386v1)**<br><sub>Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang, Zhekai Chen, Ruichuan An, Yueman Feng, Hongsheng Li, Yi Ma, Manyuan Zhang, Xihui Liu</sub> | cs.CV | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45386v1) · [abs](https://arxiv.org/abs/2612.45386v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
