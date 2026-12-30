@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-29 14:53 UTC_
+_Last updated: 2026-12-30 14:02 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/pdf/2612.45387v1)**<br><sub>Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung, Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang</sub> | cs.RO | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45387v1) · [abs](https://arxiv.org/abs/2612.45387v1) |
-| 2 | **[Beyond Invariance: Learning Typed Multiview Representations](https://arxiv.org/pdf/2612.45388v1)**<br><sub>Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber, Ronald Clark</sub> | cs.CV | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45388v1) · [abs](https://arxiv.org/abs/2612.45388v1) |
-| 3 | **[CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/pdf/2612.45386v1)**<br><sub>Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang, Zhekai Chen, Ruichuan An, Yueman Feng, Hongsheng Li, Yi Ma, Manyuan Zhang, Xihui Liu</sub> | cs.CV | 2026-12-28 | [pdf](https://arxiv.org/pdf/2612.45386v1) · [abs](https://arxiv.org/abs/2612.45386v1) |
+| 1 | **[Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/pdf/2612.47188v1)**<br><sub>Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen</sub> | cs.CV | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47188v1) · [abs](https://arxiv.org/abs/2612.47188v1) |
+| 2 | **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/pdf/2612.47147v1)**<br><sub>Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu</sub> | cs.AI | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47147v1) · [abs](https://arxiv.org/abs/2612.47147v1) |
+| 3 | **[Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/pdf/2612.47136v1)**<br><sub>Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao, Hui Ren, Heng Ji</sub> | cs.CV | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47136v1) · [abs](https://arxiv.org/abs/2612.47136v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
