@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-30 14:02 UTC_
+_Last updated: 2026-12-31 14:18 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/pdf/2612.47188v1)**<br><sub>Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen</sub> | cs.CV | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47188v1) · [abs](https://arxiv.org/abs/2612.47188v1) |
-| 2 | **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/pdf/2612.47147v1)**<br><sub>Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu</sub> | cs.AI | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47147v1) · [abs](https://arxiv.org/abs/2612.47147v1) |
-| 3 | **[Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/pdf/2612.47136v1)**<br><sub>Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao, Hui Ren, Heng Ji</sub> | cs.CV | 2026-12-29 | [pdf](https://arxiv.org/pdf/2612.47136v1) · [abs](https://arxiv.org/abs/2612.47136v1) |
+| 1 | **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/pdf/2612.49157v1)**<br><sub>Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi</sub> | cs.RO | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49157v1) · [abs](https://arxiv.org/abs/2612.49157v1) |
+| 2 | **[Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/pdf/2612.49149v1)**<br><sub>Azeez Abdikarim, Simon Matern, Olaf Hellwich</sub> | cs.CV | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49149v1) · [abs](https://arxiv.org/abs/2612.49149v1) |
+| 3 | **[Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception](https://arxiv.org/pdf/2612.49116v1)**<br><sub>Arya Rachman, Jürgen Seiler, André Kaup</sub> | cs.CV | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49116v1) · [abs](https://arxiv.org/abs/2612.49116v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
