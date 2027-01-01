@@ -121,14 +121,14 @@ No activity tracked
 
 <!-- SOTA-START -->
 **Topic:** `diffusion OR "large language model" OR "vision-language" OR reinforcement learning` • **Categories:** `cs.CV` • **Window:** last 2 day(s) • **Max:** 3  
-_Last updated: 2026-12-31 14:18 UTC_
+_Last updated: 2027-01-01 14:50 UTC_
 
 
 | # | Title | Cat. | Date | Links |
 |:-:|:------|:----:|:----:|:------|
-| 1 | **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/pdf/2612.49157v1)**<br><sub>Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi</sub> | cs.RO | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49157v1) · [abs](https://arxiv.org/abs/2612.49157v1) |
-| 2 | **[Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/pdf/2612.49149v1)**<br><sub>Azeez Abdikarim, Simon Matern, Olaf Hellwich</sub> | cs.CV | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49149v1) · [abs](https://arxiv.org/abs/2612.49149v1) |
-| 3 | **[Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception](https://arxiv.org/pdf/2612.49116v1)**<br><sub>Arya Rachman, Jürgen Seiler, André Kaup</sub> | cs.CV | 2026-12-30 | [pdf](https://arxiv.org/pdf/2612.49116v1) · [abs](https://arxiv.org/abs/2612.49116v1) |
+| 1 | **[WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/pdf/2612.51197v1)**<br><sub>Jiahua Dong, Shuai Tang, Yu-Xiong Wang</sub> | cs.CV | 2026-12-31 | [pdf](https://arxiv.org/pdf/2612.51197v1) · [abs](https://arxiv.org/abs/2612.51197v1) |
+| 2 | **[Clio: Long Video Generation with Memory Caching](https://arxiv.org/pdf/2612.51179v1)**<br><sub>Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian, Ali Najar, Ali Behrouz</sub> | cs.CV | 2026-12-31 | [pdf](https://arxiv.org/pdf/2612.51179v1) · [abs](https://arxiv.org/abs/2612.51179v1) |
+| 3 | **[Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)](https://arxiv.org/pdf/2612.51173v1)**<br><sub>Zibing Wang, Mojtaba Safari, Shansong Wang, Mingzhe Hu, Xiaofeng Yang</sub> | physics.med-ph | 2026-12-31 | [pdf](https://arxiv.org/pdf/2612.51173v1) · [abs](https://arxiv.org/abs/2612.51173v1) |
 <!-- SOTA-END -->
 ---
 ## 🎧 **Music**
